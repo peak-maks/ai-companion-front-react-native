@@ -6,7 +6,6 @@ node_modules/
 ios/
 android/
 #env file
-.env
 # Expo
 .expo/
 dist/
@@ -36,3 +35,4 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+config.bat
